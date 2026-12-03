@@ -181,19 +181,6 @@ main { flex: 1; }
 @media (max-width:420px) { .photo-carousel { width:108px; right:5px; bottom:10vh; } .photo-carousel-window { height:38vh; } .photo-carousel-heading { gap:2px; font-size:6px; } }
 @media (prefers-reduced-motion:reduce) { .photo-carousel-window { scroll-behavior:auto; } }
 
-
-.photo-card { cursor: zoom-in; }
-.photo-card:focus-visible { outline:3px solid #9a7ebe; outline-offset:4px; }
-.photo-popup { width:min(900px,92vw); max-width:92vw; max-height:90vh; padding:0; border:2px solid rgba(255,255,255,.92); border-radius:20px; background:rgba(255,248,238,.97); color:var(--ink); box-shadow:0 18px 60px rgba(48,31,68,.32); overflow:visible; }
-.photo-popup::backdrop { background:rgba(45,31,62,.72); backdrop-filter:blur(5px); }
-.photo-popup-frame { position:relative; display:flex; flex-direction:column; align-items:center; gap:12px; padding:18px; }
-.photo-popup-close { align-self:flex-end; }
-.photo-popup-image { display:grid; place-items:center; width:100%; max-height:72vh; min-height:120px; }
-.photo-popup-image img,.photo-popup-image video,.photo-popup-image canvas { display:block; max-width:100%; max-height:72vh; width:auto; height:auto; object-fit:contain; border:5px solid #fff; border-radius:12px; background:#f6effb; box-shadow:0 5px 18px rgba(90,69,116,.18); }
-.photo-popup-image canvas { width:min(480px,100%); image-rendering:pixelated; }
-.photo-popup-comment { max-width:min(680px,100%); margin:0; padding:2px 12px 8px; color:var(--ink); font-family:"VT323","Courier New",monospace; font-size:clamp(20px,2.5vw,27px); line-height:1.25; text-align:center; overflow-wrap:anywhere; }
-@media (max-width:640px) { .photo-popup { width:94vw; max-width:94vw; } .photo-popup-frame { padding:12px; gap:8px; } .photo-popup-image,.photo-popup-image img,.photo-popup-image video,.photo-popup-image canvas { max-height:68vh; } .photo-popup-comment { font-size:21px; } }
-
 .stage {
   position: relative;
   display: grid;
@@ -334,12 +321,22 @@ main { flex: 1; }
   overflow-wrap: anywhere;
 }
 
+/* Keep the message comfortably readable without oversized lettering. */
+.letter-scroll #letter-text {
+  font-size: 16px !important;
+  line-height: 1.5;
+}
+
 .envelope.letter-out {
   z-index: 11;
+  /* A fixed letter can now center against the viewport, not the envelope. */
+  perspective: none;
 }
 
 .envelope.letter-out .letter {
-  top: calc(50% + clamp(85px, 20vh, 180px));
+  position: fixed;
+  top: 50%;
+  left: 50%;
   z-index: 20;
   width: min(520px, calc(100vw - 36px));
   height: min(66vh, 620px);
@@ -415,6 +412,7 @@ main { flex: 1; }
 
 .seal {
   position: absolute;
+  z-index: 5;
   top: 78px;
   left: 50%;
   display: grid;
@@ -651,3 +649,45 @@ h2 {
     animation: none;
   }
 }
+
+
+/* Photo shown with each animal fact */
+.animal-fact-photo {
+  display: block;
+  width: min(100%, 280px);
+  max-height: 190px;
+  object-fit: cover;
+  margin: 12px auto 16px;
+  border: 3px solid var(--ink, #49365f);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 rgba(52, 35, 69, 0.18);
+}
+
+.animal-fact-photo[hidden] {
+  display: none;
+}
+
+
+/* Click-to-expand memory photo popup */
+.photo-card { cursor: zoom-in; }
+.photo-card:focus-visible { outline: 3px solid #9a7ebe; outline-offset: 4px; }
+.photo-popup {
+  width: min(760px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 32px);
+  padding: 0;
+  overflow: visible;
+  border: 3px solid #fff;
+  border-radius: 18px;
+  background: #fff8ee;
+  color: var(--ink);
+  box-shadow: 0 16px 55px rgba(35, 22, 48, .38);
+}
+.photo-popup::backdrop { background: rgba(35, 22, 48, .68); backdrop-filter: blur(4px); }
+.photo-popup-frame { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px; }
+.photo-popup-close { align-self: flex-end; }
+.photo-popup-image { display: grid; place-items: center; width: 100%; max-height: calc(100vh - 150px); overflow: hidden; }
+.photo-popup-image img, .photo-popup-image video, .photo-popup-image canvas { display: block; max-width: 100%; max-height: calc(100vh - 190px); width: auto; height: auto; object-fit: contain; border-radius: 8px; }
+.photo-popup-comment { max-width: 620px; margin: 2px 8px 4px; color: var(--ink); font-family: VT323, "Courier New", monospace; font-size: 21px; line-height: 1.25; text-align: center; white-space: pre-wrap; overflow-wrap: anywhere; }
+.photo-popup-comment[hidden] { display: none; }
+@media (max-width: 600px) { .photo-popup-frame { padding: 12px; } .photo-popup-comment { font-size: 18px; } }

@@ -216,15 +216,18 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/ls.png"
+      "src": "media/ls.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/la.png"
+      "src": "media/la.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/9.png"
+      "src": "media/9.png",
+      "text": "♡"
     },
         {
       "type": "image",
@@ -253,7 +256,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/66.png"
+      "src": "media/66.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -292,7 +296,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/72.png"
+      "src": "media/72.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -396,7 +401,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/93.png"
+      "src": "media/93.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -445,11 +451,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_0233.JPG"
+      "src": "media/IMG_0233.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/45.PNG"
+      "src": "media/45.PNG",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -498,7 +506,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/49.png"
+      "src": "media/49.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -512,31 +521,38 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_8017.JPG"
+      "src": "media/IMG_8017.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/IMG_8021.JPG"
+      "src": "media/IMG_8021.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/IMG_9108.png"
+      "src": "media/IMG_9108.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/IMG_9201.JPG"
+      "src": "media/IMG_9201.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/10.png"
+      "src": "media/10.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/50.png"
+      "src": "media/50.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/51.png"
+      "src": "media/51.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -550,23 +566,28 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/53.pnG"
+      "src": "media/53.pnG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/12.png"
+      "src": "media/12.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/13.png"
+      "src": "media/13.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/14.png"
+      "src": "media/14.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/15.png"
+      "src": "media/15.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -575,11 +596,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/17.png"
+      "src": "media/17.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/18.png"
+      "src": "media/18.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -598,7 +621,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/22.png"
+      "src": "media/22.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -607,11 +631,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/24.png"
+      "src": "media/24.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/25.png"
+      "src": "media/25.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -620,55 +646,68 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/27.png"
+      "src": "media/27.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/28.png"
+      "src": "media/28.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/29.png"
+      "src": "media/29.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/30.png"
+      "src": "media/30.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/31.png"
+      "src": "media/31.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/32.png"
+      "src": "media/32.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/33.png"
+      "src": "media/33.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/34.png"
+      "src": "media/34.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/35.png"
+      "src": "media/35.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/36.png"
+      "src": "media/36.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/37.png"
+      "src": "media/37.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/38.png"
+      "src": "media/38.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/39.png"
+      "src": "media/39.png",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -692,11 +731,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_0233.JPG"
+      "src": "media/IMG_0233.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/3.PNG"
+      "src": "media/3.PNG",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -710,7 +751,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_1225.JPG"
+      "src": "media/IMG_1225.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -759,7 +801,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/6.PNG"
+      "src": "media/6.PNG",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -768,11 +811,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_8722.PNG"
+      "src": "media/IMG_8722.PNG",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/IMG_9202.JPG"
+      "src": "media/IMG_9202.JPG",
+      "text": "♡"
     },
     {
       "type": "image",
@@ -811,15 +856,18 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/55.png"
+      "src": "media/55.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/56.png"
+      "src": "media/56.png",
+      "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/57.png"
+      "src": "media/57.png",
+      "text": "♡"
     },
     {
       "type": "image",

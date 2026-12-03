@@ -425,47 +425,66 @@
   var photoLastFrame = 0;
   var photoPaused = false;
   var photoSpeed = 15;
+  var photoPopup = null;
+  var photoPopupMedia = null;
+  var photoPopupComment = null;
 
-  var photoPopup = document.getElementById("photo-popup");
-  var photoPopupImage = document.getElementById("photo-popup-image");
-  var photoPopupComment = document.getElementById("photo-popup-comment");
-  var photoPopupClose = document.getElementById("photo-popup-close");
-
-  function openPhotoPopup(memory, index) {
-    if (!photoPopup) return;
-    photoPopupImage.replaceChildren();
-    if (memory && memory.src && memory.type === "video") {
-      var largeVideo = document.createElement("video");
-      largeVideo.src = memory.src; largeVideo.controls = true; largeVideo.playsInline = true;
-      photoPopupImage.append(largeVideo);
-    } else if (memory && memory.src) {
-      var largeImage = document.createElement("img");
-      largeImage.src = memory.src;
-      largeImage.alt = memory.caption || memory.text || "A little moment";
-      photoPopupImage.append(largeImage);
-    } else {
-      var largeCanvas = document.createElement("canvas");
-      largeCanvas.width = 480; largeCanvas.height = 600;
-      window.paintMemory(largeCanvas, memory && memory.scene != null ? memory.scene : index);
-      largeCanvas.setAttribute("aria-label", "Illustrated memory");
-      photoPopupImage.append(largeCanvas);
-    }
-    photoPopupComment.textContent = (memory && (memory.text || memory.caption)) || "♡";
-    if (!photoPopup.open) photoPopup.showModal();
-    photoPaused = true;
-    window.clearTimeout(photoResumeTimer);
-  }
-
-  if (photoPopupClose) photoPopupClose.addEventListener("click", function () { photoPopup.close(); });
-  if (photoPopup) {
+  function ensurePhotoPopup() {
+    if (photoPopup) return;
+    photoPopup = document.createElement("dialog");
+    photoPopup.className = "photo-popup";
+    photoPopup.setAttribute("aria-label", "Expanded memory photo");
+    var frame = document.createElement("div");
+    frame.className = "photo-popup-frame";
+    var close = document.createElement("button");
+    close.className = "pixel-btn photo-popup-close";
+    close.type = "button";
+    close.textContent = "close ×";
+    close.setAttribute("aria-label", "Close photo");
+    photoPopupMedia = document.createElement("div");
+    photoPopupMedia.className = "photo-popup-image";
+    photoPopupComment = document.createElement("p");
+    photoPopupComment.className = "photo-popup-comment";
+    close.addEventListener("click", function () { photoPopup.close(); });
     photoPopup.addEventListener("click", function (event) {
       if (event.target === photoPopup) photoPopup.close();
     });
     photoPopup.addEventListener("close", function () {
-      var playingVideo = photoPopupImage.querySelector("video");
-      if (playingVideo) playingVideo.pause();
-      photoPaused = false; photoLastFrame = 0;
+      photoPopupMedia.replaceChildren();
+      photoPaused = false;
+      photoLastFrame = 0;
     });
+    frame.append(close, photoPopupMedia, photoPopupComment);
+    photoPopup.append(frame);
+    document.body.append(photoPopup);
+  }
+
+  function openPhotoPopup(memory) {
+    ensurePhotoPopup();
+    photoPopupMedia.replaceChildren();
+    var media;
+    if (memory && memory.src && memory.type === "video") {
+      media = document.createElement("video");
+      media.src = memory.src;
+      media.controls = true;
+      media.playsInline = true;
+    } else if (memory && memory.src) {
+      media = document.createElement("img");
+      media.src = memory.src;
+      media.alt = memory.text || memory.caption || "A birthday memory";
+    } else {
+      media = document.createElement("canvas");
+      media.width = 480;
+      media.height = 600;
+      window.paintMemory(media, memory && memory.scene != null ? memory.scene : 0);
+    }
+    photoPopupMedia.append(media);
+    var comment = memory && (memory.text || memory.caption) || "";
+    photoPopupComment.textContent = comment;
+    photoPopupComment.hidden = !comment;
+    photoPaused = true;
+    if (typeof photoPopup.showModal === "function") photoPopup.showModal();
+    else photoPopup.setAttribute("open", "");
   }
 
   function buildPhotoCard(memory, index) {
@@ -473,10 +492,13 @@
     figure.className = "photo-card";
     figure.tabIndex = 0;
     figure.setAttribute("role", "button");
-    figure.setAttribute("aria-label", "Open photo: " + ((memory && (memory.caption || memory.text)) || "little moment"));
-    figure.addEventListener("click", function () { openPhotoPopup(memory, index); });
+    figure.setAttribute("aria-label", "Open photo: " + (memory && (memory.text || memory.caption) || "birthday memory"));
+    figure.addEventListener("click", function () { openPhotoPopup(memory); });
     figure.addEventListener("keydown", function (event) {
-      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openPhotoPopup(memory, index); }
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openPhotoPopup(memory);
+      }
     });
     figure.style.setProperty("--photo-tilt", ((index % 2 ? 1 : -1) * (0.5 + (index % 3) * 0.35)) + "deg");
     if (memory && memory.src && memory.type !== "video") {
@@ -748,10 +770,33 @@
       var animal = document.createElement("p");
       animal.className = "cite";
       animal.textContent = item.animal;
+      var animalPhoto = document.createElement("img");
+      animalPhoto.className = "animal-fact-photo";
+      animalPhoto.alt = item.animal;
+      animalPhoto.loading = "lazy";
+      animalPhoto.hidden = true;
+      panelBody.append(animal, animalPhoto);
+
+      // Look up a representative photo using the animal name already in the fact list.
+      fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(item.animal))
+        .then(function (response) {
+          if (!response.ok) throw new Error("Animal image not found");
+          return response.json();
+        })
+        .then(function (page) {
+          if (page.thumbnail && page.thumbnail.source) {
+            animalPhoto.src = page.thumbnail.source;
+            animalPhoto.hidden = false;
+          }
+        })
+        .catch(function () {
+          animalPhoto.hidden = true;
+        });
+
       var fact = document.createElement("p");
       fact.className = "quote";
       fact.textContent = item.fact;
-      panelBody.append(animal, fact);
+      panelBody.append(fact);
     } else if (kind === "encouragement") {
       var quote = document.createElement("p");
       quote.className = "quote";
