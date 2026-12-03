@@ -4,33 +4,68 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#C9B4E8">
-  <title>Happy Birthday</title>
+  <link rel="icon" href="/media/purpleheart.png">
+  <title>뭐 왜</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- <button id="clickBtn" type="button"> -->
   <header class="top">
     <canvas id="sprite-rabbit" class="sprite" width="64" height="64" aria-hidden="true"></canvas>
-    <h1>HAPPY<br>BIRTHDAY</h1>
+    <div>
+      <div><h3>to: sungah</h3></div>
+      <h1>HAPPY EDNA<br>DAY</h1>
+      <div align="right"><h3>mwah, sophia</h3></div>
+    </div>
     <canvas id="sprite-beagle" class="sprite" width="64" height="64" aria-hidden="true"></canvas>
   </header>
 
   <main>
-    <div class="stage">
-      <div class="envelope" id="envelope">
+    <div class="stage" id="letter-stage">
+      <div class="envelope" id="envelope" data-state="sealed">
         <div class="envelope-back" aria-hidden="true"></div>
-        <article class="letter" id="letter">
-          <p id="letter-text"></p>
-          <button class="tab" id="letter-tab" type="button" aria-expanded="false">pull</button>
+        <article class="letter" id="letter" aria-label="Birthday letter">
+          <button
+            class="letter-tab"
+            id="letter-tab"
+            type="button"
+            tabindex="0"
+            aria-expanded="false"
+            aria-label="Pull the letter out of the envelope"
+          >pull letter ↑</button>
+          <header class="letter-toolbar">
+            <span class="letter-kicker">✦ A LETTER FOR YOU ✦</span>
+            <button class="pixel-btn letter-close" id="letter-close" type="button" tabindex="-1">close ×</button>
+          </header>
+          <div class="letter-scroll" id="letter-scroll" tabindex="-1">
+            <p id="letter-text"></p>
+          </div>
         </article>
         <div class="pocket" aria-hidden="true"></div>
-        <div class="flap" aria-hidden="true"></div>
+        <div class="flap" id="envelope-flap">
+          <button
+            class="seal"
+            id="envelope-seal"
+            type="button"
+            aria-expanded="false"
+            aria-label="Break the wax seal and open the envelope"
+          >♥</button>
+        </div>
       </div>
-      <p class="hint" id="hint">drag the tab</p>
+      <p class="hint" id="hint" aria-live="polite">click the seal to open the envelope</p>
     </div>
   </main>
+
+  <aside class="bubble-field" id="bubble-field" aria-label="Floating bubbles to pop"></aside>
+  <aside class="photo-carousel" id="photo-carousel" aria-label="A vertical carousel of memories">
+    <div class="photo-carousel-heading"><span aria-hidden="true">✦</span><span>little moments</span><span aria-hidden="true">✦</span></div>
+    <div class="photo-carousel-window" id="photo-carousel-window" tabindex="0" aria-label="Scroll through pictures"><div class="photo-carousel-track" id="photo-carousel-track"></div></div>
+    <p class="photo-carousel-note">♡ memories ♡</p>
+  </aside>
+
 
   <footer class="shelf-wrap">
     <div class="jars">
