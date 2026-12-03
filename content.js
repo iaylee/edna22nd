@@ -5,7 +5,8 @@
 // scene picks the pixel picture when src is left off.
 
 window.BIRTHDAY = {
-  "letter": "Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.",
+  "letter": 
+    "Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.",
   "verses": [
     {"ref": "Psalms 16:11", "text": "God reveals the path of life, bringing complete joy and eternal pleasures in His presence."},
     {"ref": "Proverbs 17:17", "text": "A true friend shows love at all times, and a sibling is born to help during times of adversity."},
@@ -39,7 +40,6 @@ window.BIRTHDAY = {
     {"ref": "1 John 4:18", "text": "There is no fear in love, because perfect love drives out fear."},
     {"ref": "1 John 4:19", "text": "We are able to love because God first loved us."},
     {"ref": "John 3:16", "text": "God loved the world so much that He gave His one and only Son so that believers might have eternal life."},
-    {"ref": "Romans 5:8", "text": "God demonstrates His own love for us"},
     {"ref": "Psalms 16:11", "text": "You make known to me the path of life; you will fill me with joy in your presence, with eternal pleasures at your right hand."},
     {
       "ref": "Psalms 18:2",
@@ -120,775 +120,7 @@ window.BIRTHDAY = {
     {
       "ref": "Psalms 34:18",
       "text": "The Lord is close to the brokenhearted and saves those who are crushed in spirit."
-    },
-    // {
-    //   "ref": "Psalms 37:4",
-    //   "text": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart."
-    // },
-    // {
-    //   "ref": "Psalms 37:5",
-    //   "text": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass."
-    // },
-    // {
-    //   "ref": "Psalms 37:23",
-    //   "text": "The steps of a good man are ordered by the LORD: and he delighteth in his way."
-    // },
-    // {
-    //   "ref": "Psalms 40:1",
-    //   "text": "I waited patiently for the LORD; and he inclined unto me, and heard my cry."
-    // },
-    // {
-    //   "ref": "Psalms 42:11",
-    //   "text": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God."
-    // },
-    // {
-    //   "ref": "Psalms 46:1",
-    //   "text": "God is our refuge and strength, a very present help in trouble."
-    // },
-    // {
-    //   "ref": "Psalms 46:5",
-    //   "text": "God is in the midst of her; she shall not be moved: God shall help her, and that right early."
-    // },
-    // {
-    //   "ref": "Psalms 46:10",
-    //   "text": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth."
-    // },
-    // {
-    //   "ref": "Psalms 51:12",
-    //   "text": "Restore unto me the joy of thy salvation; and uphold me with thy free spirit."
-    // },
-    // {
-    //   "ref": "Psalms 55:22",
-    //   "text": "Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved."
-    // },
-    // {
-    //   "ref": "Psalms 56:3",
-    //   "text": "What time I am afraid, I will trust in thee."
-    // },
-    // {
-    //   "ref": "Psalms 61:2",
-    //   "text": "From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I."
-    // },
-    // {
-    //   "ref": "Psalms 62:1",
-    //   "text": "Truly my soul waiteth upon God: from him cometh my salvation."
-    // },
-    // {
-    //   "ref": "Psalms 63:3",
-    //   "text": "Because thy lovingkindness is better than life, my lips shall praise thee."
-    // },
-    // {
-    //   "ref": "Psalms 68:19",
-    //   "text": "Blessed be the Lord, who daily loadeth us with benefits, even the God of our salvation. Selah."
-    // },
-    // {
-    //   "ref": "Psalms 73:26",
-    //   "text": "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever."
-    // },
-    // {
-    //   "ref": "Psalms 84:11",
-    //   "text": "For the LORD God is a sun and shield: the LORD will give grace and glory: no good thing will he withhold from them that walk uprightly."
-    // },
-    // {
-    //   "ref": "Psalms 86:5",
-    //   "text": "For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee."
-    // },
-    // {
-    //   "ref": "Psalms 90:14",
-    //   "text": "O satisfy us early with thy mercy; that we may rejoice and be glad all our days."
-    // },
-    // {
-    //   "ref": "Psalms 91:1",
-    //   "text": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty."
-    // },
-    // {
-    //   "ref": "Psalms 91:4",
-    //   "text": "He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."
-    // },
-    // {
-    //   "ref": "Psalms 91:11",
-    //   "text": "For he shall give his angels charge over thee, to keep thee in all thy ways."
-    // },
-    // {
-    //   "ref": "Psalms 94:19",
-    //   "text": "In the multitude of my thoughts within me thy comforts delight my soul."
-    // },
-    // {
-    //   "ref": "Psalms 100:5",
-    //   "text": "For the LORD is good; his mercy is everlasting; and his truth endureth to all generations."
-    // },
-    // {
-    //   "ref": "Psalms 103:2",
-    //   "text": "Bless the LORD, O my soul, and forget not all his benefits:"
-    // },
-    // {
-    //   "ref": "Psalms 103:8",
-    //   "text": "The LORD is merciful and gracious, slow to anger, and plenteous in mercy."
-    // },
-    // {
-    //   "ref": "Psalms 103:12",
-    //   "text": "As far as the east is from the west, so far hath he removed our transgressions from us."
-    // },
-    // {
-    //   "ref": "Psalms 107:1",
-    //   "text": "O give thanks unto the LORD, for he is good: for his mercy endureth for ever."
-    // },
-    // {
-    //   "ref": "Psalms 112:7",
-    //   "text": "He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD."
-    // },
-    // {
-    //   "ref": "Psalms 116:7",
-    //   "text": "Return unto thy rest, O my soul; for the LORD hath dealt bountifully with thee."
-    // },
-    // {
-    //   "ref": "Psalms 118:6",
-    //   "text": "The LORD is on my side; I will not fear: what can man do unto me?"
-    // },
-    // {
-    //   "ref": "Psalms 118:24",
-    //   "text": "This is the day which the LORD hath made; we will rejoice and be glad in it."
-    // },
-    // {
-    //   "ref": "Psalms 119:105",
-    //   "text": "Thy word is a lamp unto my feet, and a light unto my path."
-    // },
-    // {
-    //   "ref": "Psalms 119:114",
-    //   "text": "Thou art my hiding place and my shield: I hope in thy word."
-    // },
-    // {
-    //   "ref": "Psalms 121:1",
-    //   "text": "I will lift up mine eyes unto the hills, from whence cometh my help."
-    // },
-    // {
-    //   "ref": "Psalms 121:2",
-    //   "text": "My help cometh from the LORD, which made heaven and earth."
-    // },
-    // {
-    //   "ref": "Psalms 121:7",
-    //   "text": "The LORD shall preserve thee from all evil: he shall preserve thy soul."
-    // },
-    // {
-    //   "ref": "Psalms 121:8",
-    //   "text": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
-    // },
-    // {
-    //   "ref": "Psalms 126:3",
-    //   "text": "The LORD hath done great things for us; whereof we are glad."
-    // },
-    // {
-    //   "ref": "Psalms 133:1",
-    //   "text": "Behold, how good and how pleasant it is for brethren to dwell together in unity!"
-    // },
-    // {
-    //   "ref": "Psalms 136:1",
-    //   "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
-    // },
-    // {
-    //   "ref": "Psalms 138:8",
-    //   "text": "The LORD will perfect that which concerneth me: thy mercy, O LORD, endureth for ever: forsake not the works of thine own hands."
-    // },
-    // {
-    //   "ref": "Psalms 139:14",
-    //   "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."
-    // },
-    // {
-    //   "ref": "Psalms 143:8",
-    //   "text": "Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee."
-    // },
-    // {
-    //   "ref": "Psalms 145:9",
-    //   "text": "The LORD is good to all: and his tender mercies are over all his works."
-    // },
-    // {
-    //   "ref": "Psalms 145:18",
-    //   "text": "The LORD is nigh unto all them that call upon him, to all that call upon him in truth."
-    // },
-    // {
-    //   "ref": "Psalms 147:3",
-    //   "text": "He healeth the broken in heart, and bindeth up their wounds."
-    // },
-    // {
-    //   "ref": "Proverbs 3:3",
-    //   "text": "Let not mercy and truth forsake thee: bind them about thy neck; write them upon the table of thine heart:"
-    // },
-    // {
-    //   "ref": "Proverbs 3:5",
-    //   "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding."
-    // },
-    // {
-    //   "ref": "Proverbs 3:6",
-    //   "text": "In all thy ways acknowledge him, and he shall direct thy paths."
-    // },
-    // {
-    //   "ref": "Proverbs 4:23",
-    //   "text": "Keep thy heart with all diligence; for out of it are the issues of life."
-    // },
-    // {
-    //   "ref": "Proverbs 11:25",
-    //   "text": "The liberal soul shall be made fat: and he that watereth shall be watered also himself."
-    // },
-    // {
-    //   "ref": "Proverbs 12:25",
-    //   "text": "Heaviness in the heart of man maketh it stoop: but a good word maketh it glad."
-    // },
-    // {
-    //   "ref": "Proverbs 15:13",
-    //   "text": "A merry heart maketh a cheerful countenance: but by sorrow of the heart the spirit is broken."
-    // },
-    // {
-    //   "ref": "Proverbs 15:30",
-    //   "text": "The light of the eyes rejoiceth the heart: and a good report maketh the bones fat."
-    // },
-    // {
-    //   "ref": "Proverbs 16:3",
-    //   "text": "Commit thy works unto the LORD, and thy thoughts shall be established."
-    // },
-    // {
-    //   "ref": "Proverbs 16:24",
-    //   "text": "Pleasant words are as an honeycomb, sweet to the soul, and health to the bones."
-    // },
-    // {
-    //   "ref": "Proverbs 17:17",
-    //   "text": "A friend loveth at all times, and a brother is born for adversity."
-    // },
-    // {
-    //   "ref": "Proverbs 18:10",
-    //   "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe."
-    // },
-    // {
-    //   "ref": "Proverbs 27:17",
-    //   "text": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend."
-    // },
-    // {
-    //   "ref": "Proverbs 31:25",
-    //   "text": "Strength and honour are her clothing; and she shall rejoice in time to come."
-    // },
-    // {
-    //   "ref": "Ecclesiastes 4:9",
-    //   "text": "Two are better than one; because they have a good reward for their labour."
-    // },
-    // {
-    //   "ref": "Ecclesiastes 4:10",
-    //   "text": "For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up."
-    // },
-    // {
-    //   "ref": "Isaiah 12:2",
-    //   "text": "Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation."
-    // },
-    // {
-    //   "ref": "Isaiah 26:3",
-    //   "text": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee."
-    // },
-    // {
-    //   "ref": "Isaiah 30:21",
-    //   "text": "And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left."
-    // },
-    // {
-    //   "ref": "Isaiah 40:11",
-    //   "text": "He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young."
-    // },
-    // {
-    //   "ref": "Isaiah 40:29",
-    //   "text": "He giveth power to the faint; and to them that have no might he increaseth strength."
-    // },
-    // {
-    //   "ref": "Isaiah 40:31",
-    //   "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
-    // },
-    // {
-    //   "ref": "Isaiah 41:10",
-    //   "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
-    // },
-    // {
-    //   "ref": "Isaiah 41:13",
-    //   "text": "For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee."
-    // },
-    // {
-    //   "ref": "Isaiah 43:1",
-    //   "text": "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine."
-    // },
-    // {
-    //   "ref": "Isaiah 43:2",
-    //   "text": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee."
-    // },
-    // {
-    //   "ref": "Isaiah 43:19",
-    //   "text": "Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert."
-    // },
-    // {
-    //   "ref": "Isaiah 46:4",
-    //   "text": "And even to your old age I am he; and even to hoar hairs will I carry you: I have made, and I will bear; even I will carry, and will deliver you."
-    // },
-    // {
-    //   "ref": "Isaiah 54:10",
-    //   "text": "For the mountains shall depart, and the hills be removed; but my kindness shall not depart from thee, neither shall the covenant of my peace be removed, saith the LORD that hath mercy on thee."
-    // },
-    // {
-    //   "ref": "Isaiah 58:11",
-    //   "text": "And the LORD shall guide thee continually, and satisfy thy soul in drought, and make fat thy bones: and thou shalt be like a watered garden, and like a spring of water, whose waters fail not."
-    // },
-    // {
-    //   "ref": "Jeremiah 17:7",
-    //   "text": "Blessed is the man that trusteth in the LORD, and whose hope the LORD is."
-    // },
-    // {
-    //   "ref": "Jeremiah 29:11",
-    //   "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
-    // },
-    // {
-    //   "ref": "Jeremiah 31:3",
-    //   "text": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee."
-    // },
-    // {
-    //   "ref": "Jeremiah 32:17",
-    //   "text": "Ah Lord GOD! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee:"
-    // },
-    // {
-    //   "ref": "Jeremiah 33:3",
-    //   "text": "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not."
-    // },
-    // {
-    //   "ref": "Lamentations 3:22",
-    //   "text": "It is of the LORD’S mercies that we are not consumed, because his compassions fail not."
-    // },
-    // {
-    //   "ref": "Lamentations 3:23",
-    //   "text": "They are new every morning: great is thy faithfulness."
-    // },
-    // {
-    //   "ref": "Lamentations 3:25",
-    //   "text": "The LORD is good unto them that wait for him, to the soul that seeketh him."
-    // },
-    // {
-    //   "ref": "Micah 6:8",
-    //   "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
-    // },
-    // {
-    //   "ref": "Micah 7:7",
-    //   "text": "Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me."
-    // },
-    // {
-    //   "ref": "Nahum 1:7",
-    //   "text": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him."
-    // },
-    // {
-    //   "ref": "Habakkuk 3:19",
-    //   "text": "The LORD God is my strength, and he will make my feet like hinds’ feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments."
-    // },
-    // {
-    //   "ref": "Zephaniah 3:17",
-    //   "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."
-    // },
-    // {
-    //   "ref": "Zechariah 4:6",
-    //   "text": "Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts."
-    // },
-    // {
-    //   "ref": "Exodus 14:14",
-    //   "text": "The LORD shall fight for you, and ye shall hold your peace."
-    // },
-    // {
-    //   "ref": "Numbers 6:24",
-    //   "text": "The LORD bless thee, and keep thee:"
-    // },
-    // {
-    //   "ref": "Numbers 6:25",
-    //   "text": "The LORD make his face shine upon thee, and be gracious unto thee:"
-    // },
-    // {
-    //   "ref": "Numbers 6:26",
-    //   "text": "The LORD lift up his countenance upon thee, and give thee peace."
-    // },
-    // {
-    //   "ref": "Deuteronomy 31:6",
-    //   "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee."
-    // },
-    // {
-    //   "ref": "Deuteronomy 31:8",
-    //   "text": "And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed."
-    // },
-    // {
-    //   "ref": "Joshua 1:9",
-    //   "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
-    // },
-    // {
-    //   "ref": "Matthew 5:4",
-    //   "text": "Blessed are they that mourn: for they shall be comforted."
-    // },
-    // {
-    //   "ref": "Matthew 5:8",
-    //   "text": "Blessed are the pure in heart: for they shall see God."
-    // },
-    // {
-    //   "ref": "Matthew 5:9",
-    //   "text": "Blessed are the peacemakers: for they shall be called the children of God."
-    // },
-    // {
-    //   "ref": "Matthew 5:14",
-    //   "text": "Ye are the light of the world. A city that is set on an hill cannot be hid."
-    // },
-    // {
-    //   "ref": "Matthew 5:16",
-    //   "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven."
-    // },
-    // {
-    //   "ref": "Matthew 6:26",
-    //   "text": "Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Are ye not much better than they?"
-    // },
-    // {
-    //   "ref": "Matthew 6:33",
-    //   "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."
-    // },
-    // {
-    //   "ref": "Matthew 6:34",
-    //   "text": "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof."
-    // },
-    // {
-    //   "ref": "Matthew 7:7",
-    //   "text": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:"
-    // },
-    // {
-    //   "ref": "Matthew 11:28",
-    //   "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
-    // },
-    // {
-    //   "ref": "Matthew 11:29",
-    //   "text": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls."
-    // },
-    // {
-    //   "ref": "Matthew 19:26",
-    //   "text": "But Jesus beheld them, and said unto them, With men this is impossible; but with God all things are possible."
-    // },
-    // {
-    //   "ref": "Matthew 28:20",
-    //   "text": "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen."
-    // },
-    // {
-    //   "ref": "Mark 10:27",
-    //   "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible."
-    // },
-    // {
-    //   "ref": "Luke 1:37",
-    //   "text": "For with God nothing shall be impossible."
-    // },
-    // {
-    //   "ref": "Luke 6:31",
-    //   "text": "And as ye would that men should do to you, do ye also to them likewise."
-    // },
-    // {
-    //   "ref": "Luke 12:7",
-    //   "text": "But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows."
-    // },
-    // {
-    //   "ref": "John 1:5",
-    //   "text": "And the light shineth in darkness; and the darkness comprehended it not."
-    // },
-    // {
-    //   "ref": "John 3:16",
-    //   "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
-    // },
-    // {
-    //   "ref": "John 8:12",
-    //   "text": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life."
-    // },
-    // {
-    //   "ref": "John 10:10",
-    //   "text": "The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly."
-    // },
-    // {
-    //   "ref": "John 13:34",
-    //   "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another."
-    // },
-    // {
-    //   "ref": "John 14:1",
-    //   "text": "Let not your heart be troubled: ye believe in God, believe also in me."
-    // },
-    // {
-    //   "ref": "John 14:27",
-    //   "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
-    // },
-    // {
-    //   "ref": "John 15:12",
-    //   "text": "This is my commandment, That ye love one another, as I have loved you."
-    // },
-    // {
-    //   "ref": "John 15:13",
-    //   "text": "Greater love hath no man than this, that a man lay down his life for his friends."
-    // },
-    // {
-    //   "ref": "John 16:33",
-    //   "text": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world."
-    // },
-    // {
-    //   "ref": "Romans 5:5",
-    //   "text": "And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us."
-    // },
-    // {
-    //   "ref": "Romans 5:8",
-    //   "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
-    // },
-    // {
-    //   "ref": "Romans 8:1",
-    //   "text": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit."
-    // },
-    // {
-    //   "ref": "Romans 8:18",
-    //   "text": "For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us."
-    // },
-    // {
-    //   "ref": "Romans 8:28",
-    //   "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose."
-    // },
-    // {
-    //   "ref": "Romans 8:31",
-    //   "text": "What shall we then say to these things? If God be for us, who can be against us?"
-    // },
-    // {
-    //   "ref": "Romans 8:38",
-    //   "text": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come,"
-    // },
-    // {
-    //   "ref": "Romans 8:39",
-    //   "text": "Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."
-    // },
-    // {
-    //   "ref": "Romans 12:10",
-    //   "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;"
-    // },
-    // {
-    //   "ref": "Romans 12:12",
-    //   "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;"
-    // },
-    // {
-    //   "ref": "Romans 15:13",
-    //   "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."
-    // },
-    // {
-    //   "ref": "1 Corinthians 10:13",
-    //   "text": "There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."
-    // },
-    // {
-    //   "ref": "1 Corinthians 13:4",
-    //   "text": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,"
-    // },
-    // {
-    //   "ref": "1 Corinthians 13:7",
-    //   "text": "Beareth all things, believeth all things, hopeth all things, endureth all things."
-    // },
-    // {
-    //   "ref": "1 Corinthians 15:58",
-    //   "text": "Therefore, my beloved brethren, be ye stedfast, unmovable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord."
-    // },
-    // {
-    //   "ref": "1 Corinthians 16:14",
-    //   "text": "Let all your things be done with charity."
-    // },
-    // {
-    //   "ref": "2 Corinthians 1:3",
-    //   "text": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort;"
-    // },
-    // {
-    //   "ref": "2 Corinthians 3:17",
-    //   "text": "Now the Lord is that Spirit: and where the Spirit of the Lord is, there is liberty."
-    // },
-    // {
-    //   "ref": "2 Corinthians 5:17",
-    //   "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
-    // },
-    // {
-    //   "ref": "2 Corinthians 9:8",
-    //   "text": "And God is able to make all grace abound toward you; that ye, always having all sufficiency in all things, may abound to every good work:"
-    // },
-    // {
-    //   "ref": "2 Corinthians 12:9",
-    //   "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."
-    // },
-    // {
-    //   "ref": "Galatians 5:22",
-    //   "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,"
-    // },
-    // {
-    //   "ref": "Galatians 6:9",
-    //   "text": "And let us not be weary in well doing: for in due season we shall reap, if we faint not."
-    // },
-    // {
-    //   "ref": "Ephesians 2:8",
-    //   "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:"
-    // },
-    // {
-    //   "ref": "Ephesians 2:10",
-    //   "text": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them."
-    // },
-    // {
-    //   "ref": "Ephesians 3:20",
-    //   "text": "Now unto him that is able to do exceeding abundantly above all that we ask or think, according to the power that worketh in us,"
-    // },
-    // {
-    //   "ref": "Ephesians 4:32",
-    //   "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you."
-    // },
-    // {
-    //   "ref": "Ephesians 6:10",
-    //   "text": "Finally, my brethren, be strong in the Lord, and in the power of his might."
-    // },
-    // {
-    //   "ref": "Philippians 1:6",
-    //   "text": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:"
-    // },
-    // {
-    //   "ref": "Philippians 4:4",
-    //   "text": "Rejoice in the Lord alway: and again I say, Rejoice."
-    // },
-    // {
-    //   "ref": "Philippians 4:6",
-    //   "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."
-    // },
-    // {
-    //   "ref": "Philippians 4:7",
-    //   "text": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."
-    // },
-    // {
-    //   "ref": "Philippians 4:8",
-    //   "text": "Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things."
-    // },
-    // {
-    //   "ref": "Philippians 4:13",
-    //   "text": "I can do all things through Christ which strengtheneth me."
-    // },
-    // {
-    //   "ref": "Philippians 4:19",
-    //   "text": "But my God shall supply all your need according to his riches in glory by Christ Jesus."
-    // },
-    // {
-    //   "ref": "Colossians 3:12",
-    //   "text": "Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering;"
-    // },
-    // {
-    //   "ref": "Colossians 3:15",
-    //   "text": "And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful."
-    // },
-    // {
-    //   "ref": "Colossians 3:23",
-    //   "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;"
-    // },
-    // {
-    //   "ref": "1 Thessalonians 5:11",
-    //   "text": "Wherefore comfort yourselves together, and edify one another, even as also ye do."
-    // },
-    // {
-    //   "ref": "1 Thessalonians 5:16",
-    //   "text": "Rejoice evermore."
-    // },
-    // {
-    //   "ref": "1 Thessalonians 5:17",
-    //   "text": "Pray without ceasing."
-    // },
-    // {
-    //   "ref": "1 Thessalonians 5:18",
-    //   "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you."
-    // },
-    // {
-    //   "ref": "2 Thessalonians 2:16",
-    //   "text": "Now our Lord Jesus Christ himself, and God, even our Father, which hath loved us, and hath given us everlasting consolation and good hope through grace,"
-    // },
-    // {
-    //   "ref": "2 Thessalonians 3:3",
-    //   "text": "But the Lord is faithful, who shall stablish you, and keep you from evil."
-    // },
-    // {
-    //   "ref": "2 Timothy 1:7",
-    //   "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."
-    // },
-    // {
-    //   "ref": "Hebrews 4:16",
-    //   "text": "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."
-    // },
-    // {
-    //   "ref": "Hebrews 6:19",
-    //   "text": "Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil;"
-    // },
-    // {
-    //   "ref": "Hebrews 10:23",
-    //   "text": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)"
-    // },
-    // {
-    //   "ref": "Hebrews 11:1",
-    //   "text": "Now faith is the substance of things hoped for, the evidence of things not seen."
-    // },
-    // {
-    //   "ref": "Hebrews 12:2",
-    //   "text": "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God."
-    // },
-    // {
-    //   "ref": "Hebrews 13:5",
-    //   "text": "Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee."
-    // },
-    // {
-    //   "ref": "Hebrews 13:6",
-    //   "text": "So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me."
-    // },
-    // {
-    //   "ref": "Hebrews 13:8",
-    //   "text": "Jesus Christ the same yesterday, and to day, and for ever."
-    // },
-    // {
-    //   "ref": "James 1:2",
-    //   "text": "My brethren, count it all joy when ye fall into divers temptations;"
-    // },
-    // {
-    //   "ref": "James 1:5",
-    //   "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him."
-    // },
-    // {
-    //   "ref": "James 1:12",
-    //   "text": "Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him."
-    // },
-    // {
-    //   "ref": "James 1:17",
-    //   "text": "Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning."
-    // },
-    // {
-    //   "ref": "James 4:8",
-    //   "text": "Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double minded."
-    // },
-    // {
-    //   "ref": "1 Peter 1:3",
-    //   "text": "Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead,"
-    // },
-    // {
-    //   "ref": "1 Peter 5:7",
-    //   "text": "Casting all your care upon him; for he careth for you."
-    // },
-    // {
-    //   "ref": "1 Peter 5:10",
-    //   "text": "But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, make you perfect, stablish, strengthen, settle you."
-    // },
-    // {
-    //   "ref": "1 John 3:1",
-    //   "text": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not."
-    // },
-    // {
-    //   "ref": "1 John 4:7",
-    //   "text": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God."
-    // },
-    // {
-    //   "ref": "1 John 4:18",
-    //   "text": "There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love."
-    // },
-    // {
-    //   "ref": "1 John 4:19",
-    //   "text": "We love him, because he first loved us."
-    // },
-    // {
-    //   "ref": "Revelation 21:4",
-    //   "text": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away."
-    // },
-    // {
-    //   "ref": "Revelation 21:5",
-    //   "text": "And he that sat upon the throne said, Behold, I make all things new. And he said unto me, Write: for these words are true and faithful."
-    // }
+    }
   ],
   "jokes": [
     "I was going to tell a pencil joke, but it was pointless.",
@@ -979,7 +211,8 @@ window.BIRTHDAY = {
   "memories": [
     {
       "type": "image",
-      "src": "media/1.png"
+      "src": "media/1.png",
+      "text": "i love your smile here"
     },
     {
       "type": "image",
@@ -993,21 +226,30 @@ window.BIRTHDAY = {
       "type": "image",
       "src": "media/9.png"
     },
-    {
+        {
       "type": "image",
-      "src": "media/60.png"
+      "src": "media/IMG_3421.jpg",
+      "text": "LMAOOOOOOOOO"
     },
     {
       "type": "image",
-      "src": "media/61.png"
+      "src": "media/60.png",
+      "text": "but the true view here was us"
     },
     {
       "type": "image",
-      "src": "media/62.png"
+      "src": "media/61.png",
+      "text": "bro let me eat my chonggakmoo in peace"
     },
     {
       "type": "image",
-      "src": "media/63.png"
+      "src": "media/62.png",
+      "text": "nom"
+    },
+    {
+      "type": "image",
+      "src": "media/63.png",
+      "text": "PINK CHEEKIES"
     },
     {
       "type": "image",
@@ -1015,31 +257,38 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/64.png"
+      "src": "media/64.png",
+      "text": "genuinely tho why do these things happen to me"
     },
     {
       "type": "image",
-      "src": "media/65.png"
+      "src": "media/65.png",
+      "text": "guys🧐 i think she knows that she's cute 🤔"
     },
     {
       "type": "image",
-      "src": "media/67.png"
+      "src": "media/67.png",
+      "text": "do u rmbr when this pic was taken?"
     },
     {
       "type": "image",
-      "src": "media/68.png"
+      "src": "media/68.png",
+      "text": "yum (bongga tonkatsu portions are ridonkulous)"
     },
     {
       "type": "image",
-      "src": "media/70.png"
+      "src": "media/70.png",
+      "text": "ah youth."
     },
     {
       "type": "image",
-      "src": "media/69.png"
+      "src": "media/69.png",
+      "text": "did you know? smarties make you smarter."
     },
     {
       "type": "image",
-      "src": "media/71.png"
+      "src": "media/71.png",
+      "text": "너만 귀여우면 다야?"
     },
     {
       "type": "image",
@@ -1047,83 +296,103 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/73.png"
+      "src": "media/73.png",
+      "text": "'ehhh?'"
     },
     {
       "type": "image",
-      "src": "media/74.png"
+      "src": "media/74.png",
+      "text": "malatang after 원례회 back when you lived in new west"
     },
     {
       "type": "image",
-      "src": "media/75.png"
+      "src": "media/75.png",
+      "text": "the start of legendary sleepovers"
     },
     {
       "type": "image",
-      "src": "media/76.png"
+      "src": "media/76.png",
+      "text": "he was liiiiike"
     },
     {
       "type": "image",
-      "src": "media/77.png"
+      "src": "media/77.png",
+      "text": "bibbity bobbity bible come throoooough!"
     },
     {
       "type": "image",
-      "src": "media/78.png"
+      "src": "media/78.png",
+      "text": "lemme just stroke my beard real quick"
     },
     {
       "type": "image",
-      "src": "media/79.png"
+      "src": "media/79.png",
+      "text": "ryongieeeeee 5959595955995959595959595959595959595959595"
     },
     {
       "type": "image",
-      "src": "media/80.png"
+      "src": "media/80.png",
+      "text":"sunsun"
     },
     {
       "type": "image",
-      "src": "media/81.png"
+      "src": "media/81.png",
+      "text":"hiahia"
     },
     {
       "type": "image",
-      "src": "media/83.png"
+      "src": "media/83.png",
+      "text": "cupgah"
     },
     {
       "type": "image",
-      "src": "media/82.png"
+      "src": "media/82.png",
+      "text":"😋"
     },
     {
       "type": "image",
-      "src": "media/84.png"
+      "src": "media/84.png",
+      "text": "look, it's a wild longhaired sungah!"
     },
     {
       "type": "image",
-      "src": "media/85.png"
+      "src": "media/85.png",
+      "text": "too cool😎"
     },
     {
       "type": "image",
-      "src": "media/86.png"
+      "src": "media/86.png",
+      "text": "i still read thru it sometimes. may i have another updated one? :0 👉 👈"
     },
     {
       "type": "image",
-      "src": "media/87.png"
+      "src": "media/87.png",
+      "text": "i look cute. (see next pic)"
     },
     {
       "type": "image",
-      "src": "media/88.png"
+      "src": "media/88.png",
+      "text": "you look cute."
     },
     {
       "type": "image",
-      "src": "media/89.png"
+      "src": "media/89.png",
+      "text": "call this the beginning of several masterpieces (still ongoing)"
     },
     {
       "type": "image",
-      "src": "media/90.png"
+      "src": "media/90.png",
+      "text": "'save me shay unni!' sophia cried. 'i cannot help you' whispered shay. 'grrrr' said sungah."
     },
     {
       "type": "image",
-      "src": "media/91.png"
+      "src": "media/91.png",
+      "text": "call me big poofy cuddly burrito"
     },
     {
       "type": "image",
-      "src": "media/92.png"
+      "src": "media/92.png",
+      "text": "요번 연도거 잘 갔다올게"
     },
     {
       "type": "image",
@@ -1131,39 +400,48 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/94.png"
+      "src": "media/94.png",
+      "text": "BZZZZZZZZZZZZZZZ said sungah's toothbrush"
     },
     {
       "type": "image",
-      "src": "media/95.png"
+      "src": "media/95.png",
+      "text": "· 3 ·"
     },
     {
       "type": "image",
-      "src": "media/96.png"
+      "src": "media/96.png",
+      "text": "·ㅅ·"
     },
     {
       "type": "image",
-      "src": "media/97.png"
+      "src": "media/97.png",
+      "text": "awwwwwwwwwwwwwwww so cuteeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (the pompompurin)"
     },
     {
       "type": "image",
-      "src": "media/98.png"
+      "src": "media/98.png",
+      "text": "eggs within egg"
     },
     {
       "type": "image",
-      "src": "media/99.png"
+      "src": "media/99.png",
+      "text": "one of my fav days w u hehe"
     },
     {
       "type": "image",
-      "src": "media/100.png"
+      "src": "media/100.png",
+      "text": "you think ur so cool hUh? ...yes, yes you are."
     },
     {
       "type": "image",
-      "src": "media/43.PNG"
+      "src": "media/43.PNG",
+      "text": "megalodon?"
     },
     {
       "type": "image",
-      "src": "media/44.PNG"
+      "src": "media/44.PNG",
+      "text": "megalodon."
     },
     {
       "type": "image",
@@ -1175,39 +453,48 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_0913.JPG"
+      "src": "media/IMG_0913.JPG",
+      "text": "tbh i don't think anything will ever beat edna"
     },
     {
       "type": "image",
-      "src": "media/IMG_1058.JPG"
+      "src": "media/IMG_1058.JPG",
+      "text": "what a blessing it was to serve these girls with you babie"
     },
     {
       "type": "image",
-      "src": "media/IMG_1071.JPG"
+      "src": "media/IMG_1071.JPG",
+      "text": "come back"
     },
     {
       "type": "image",
-      "src": "media/IMG_1227.JPG"
+      "src": "media/IMG_1227.JPG",
+      "text": "photographer: alice yeonjin lee"
     },
     {
       "type": "image",
-      "src": "media/46.png"
+      "src": "media/46.png",
+      "text": "emBODIMENT of :0"
     },
     {
       "type": "image",
-      "src": "media/47.PNG"
+      "src": "media/47.PNG",
+      "text": "BEARD AHAHAHHAHAHA"
     },
     {
       "type": "image",
-      "src": "media/IMG_1502.JPEG"
+      "src": "media/IMG_1502.JPEG",
+      "text": "why am i always in HT photos spacing out eating"
     },
     {
       "type": "image",
-      "src": "media/IMG_1634.PNG"
+      "src": "media/IMG_1634.PNG",
+      "text": "i didn't know she flexible like dat :0"
     },
     {
       "type": "image",
-      "src": "media/48.png"
+      "src": "media/48.png",
+      "text": "good nighties"
     },
     {
       "type": "image",
@@ -1215,11 +502,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_3480.JPG"
+      "src": "media/IMG_3480.JPG",
+      "text": "babie"
     },
     {
       "type": "image",
-      "src": "media/IMG_8003.JPG"
+      "src": "media/IMG_8003.JPG",
+      "text": "i was thiiiiiiiiiiiis close to smacking david"
     },
     {
       "type": "image",
@@ -1251,11 +540,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/52.pnG"
+      "src": "media/52.pnG",
+      "text": "the start of a legend"
     },
     {
       "type": "image",
-      "src": "media/11.png"
+      "src": "media/11.png",
+      "text": "i miss gregg"
     },
     {
       "type": "image",
@@ -1279,7 +570,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/16.png"
+      "src": "media/16.png",
+      "text": "jinsim so gamdongs"
     },
     {
       "type": "image",
@@ -1291,15 +583,18 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/19.png"
+      "src": "media/19.png",
+      "text": "here, you see the subject in her natural environment."
     },
     {
       "type": "image",
-      "src": "media/20.png"
+      "src": "media/20.png",
+      "text": "babie is babieing"
     },
     {
       "type": "image",
-      "src": "media/21.png"
+      "src": "media/21.png",
+      "text": "one of my fav pics as long as it's looked at from a good distance."
     },
     {
       "type": "image",
@@ -1307,7 +602,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/23.png"
+      "src": "media/23.png",
+      "text": "1.0"
     },
     {
       "type": "image",
@@ -1319,7 +615,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/26.png"
+      "src": "media/26.png",
+      "text": "hi timothy, hank and brownieeee<3333 \noh, and sungah too"
     },
     {
       "type": "image",
@@ -1375,23 +672,23 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/40.png"
+      "src": "media/40.png",
+      "text": "timed the blink wrong"
     },
     {
       "type": "image",
-      "src": "media/41.png"
+      "src": "media/41.png",
+      "text": "the babie angle. can you find the other one?"
     },
     {
       "type": "image",
-      "src": "media/IMG_0125.WEBP"
+      "src": "media/IMG_0125.WEBP",
+      "text": "the first time i ever changed ur contact: pink backyardigan"
     },
     {
       "type": "image",
-      "src": "media/IMG_0176.PNG"
-    },
-    {
-      "type": "image",
-      "src": "media/DSCF1187.JPG"
+      "src": "media/DSCF1187.JPG",
+      "text": "big fantabulously FAT nap 5 mins before this"
     },
     {
       "type": "image",
@@ -1403,11 +700,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/4.PNG"
+      "src": "media/4.PNG",
+      "text": "pic still haunts me WHAT IF I FELL HUHHHHHHH"
     },
     {
       "type": "image",
-      "src": "media/IMG_1213.JPG"
+      "src": "media/IMG_1213.JPG",
+      "text": "now who's olaf hm?"
     },
     {
       "type": "image",
@@ -1415,39 +714,48 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/2.PNG"
+      "src": "media/2.PNG",
+      "text": "the timing omg"
     },
     {
       "type": "image",
-      "src": "media/IMG_2682.PNG"
+      "src": "media/IMG_2682.PNG",
+      "text": "MWAHAHAHAHAHAHHHAHAHAHHAHAHAHAHAHAHAHAHAHAH"
     },
     {
       "type": "image",
-      "src": "media/IMG_2951.PNG"
+      "src": "media/IMG_2951.PNG",
+      "text": "o hi 호랭이<3"
     },
     {
       "type": "image",
-      "src": "media/IMG_2966.JPG"
+      "src": "media/IMG_2966.JPG",
+      "text": "can't believe u almost made me doubt pastor alex"
     },
     {
       "type": "image",
-      "src": "media/5.png"
+      "src": "media/5.png",
+      "text": "skill issue"
     },
     {
       "type": "image",
-      "src": "media/42.png"
+      "src": "media/42.png",
+      "text": "the babie angle. can you find the other one?"
     },
     {
       "type": "image",
-      "src": "media/IMG_4582.jpg"
+      "src": "media/IMG_4582.jpg",
+      "text": "i still need sunglasses that don't make me look like the monkey king LOL"
     },
     {
       "type": "image",
-      "src": "media/IMG_5358.JPG"
+      "src": "media/IMG_5358.JPG",
+      "text": "i luv this pic"
     },
     {
       "type": "image",
-      "src": "media/IMG_5384.JPG"
+      "src": "media/IMG_5384.JPG",
+      "text": "2.0"
     },
     {
       "type": "image",
@@ -1455,7 +763,8 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/7.PNG"
+      "src": "media/7.PNG",
+      "text": "prolly one of our first hangouts?"
     },
     {
       "type": "image",
@@ -1467,35 +776,38 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_9889.pnG"
+      "src": "media/IMG_9889.pnG",
+      "text": "adorable."
     },
     {
       "type": "image",
-      "src": "media/IMG_9915.JPG"
+      "src": "media/IMG_9915.JPG",
+      "text": "unni pt1"
     },
     {
       "type": "image",
-      "src": "media/IMG_9202.JPG"
+      "src": "media/IMG_9202.JPG",
+      "text": "yum cake"
     },
     {
       "type": "image",
-      "src": "media/IMG_9916.JPG"
+      "src": "media/IMG_9916.JPG",
+      "text": "unni pt2"
     },
     {
       "type": "image",
-      "src": "media/IMG_9984.JPG"
+      "src": "media/IMG_9984.JPG",
+      "text": "look, she says, it's shaped like a heart, she says. (sniffilytoocough)"
     },
     {
       "type": "image",
-      "src": "media/8.png"
+      "src": "media/8.png",
+      "text": "stil one of my fav pics of u LOL \nmy masterpiece."
     },
-
-
-
-
     {
       "type": "image",
-      "src": "media/54.png"
+      "src": "media/54.png",
+      "text": "TEEEEEEE ONEEEEEEE (hle i love you)"
     },
     {
       "type": "image",
@@ -1511,11 +823,13 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/58.png"
+      "src": "media/58.png",
+      "text": "groggy. why do you look so bbanjak"
     },
     {
       "type": "image",
-      "src": "media/59.png"
+      "src": "media/59.png",
+      "text": "ㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎㅎ"
     }
   ]
 };

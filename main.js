@@ -426,9 +426,58 @@
   var photoPaused = false;
   var photoSpeed = 15;
 
+  var photoPopup = document.getElementById("photo-popup");
+  var photoPopupImage = document.getElementById("photo-popup-image");
+  var photoPopupComment = document.getElementById("photo-popup-comment");
+  var photoPopupClose = document.getElementById("photo-popup-close");
+
+  function openPhotoPopup(memory, index) {
+    if (!photoPopup) return;
+    photoPopupImage.replaceChildren();
+    if (memory && memory.src && memory.type === "video") {
+      var largeVideo = document.createElement("video");
+      largeVideo.src = memory.src; largeVideo.controls = true; largeVideo.playsInline = true;
+      photoPopupImage.append(largeVideo);
+    } else if (memory && memory.src) {
+      var largeImage = document.createElement("img");
+      largeImage.src = memory.src;
+      largeImage.alt = memory.caption || memory.text || "A little moment";
+      photoPopupImage.append(largeImage);
+    } else {
+      var largeCanvas = document.createElement("canvas");
+      largeCanvas.width = 480; largeCanvas.height = 600;
+      window.paintMemory(largeCanvas, memory && memory.scene != null ? memory.scene : index);
+      largeCanvas.setAttribute("aria-label", "Illustrated memory");
+      photoPopupImage.append(largeCanvas);
+    }
+    photoPopupComment.textContent = (memory && (memory.text || memory.caption)) || "♡";
+    if (!photoPopup.open) photoPopup.showModal();
+    photoPaused = true;
+    window.clearTimeout(photoResumeTimer);
+  }
+
+  if (photoPopupClose) photoPopupClose.addEventListener("click", function () { photoPopup.close(); });
+  if (photoPopup) {
+    photoPopup.addEventListener("click", function (event) {
+      if (event.target === photoPopup) photoPopup.close();
+    });
+    photoPopup.addEventListener("close", function () {
+      var playingVideo = photoPopupImage.querySelector("video");
+      if (playingVideo) playingVideo.pause();
+      photoPaused = false; photoLastFrame = 0;
+    });
+  }
+
   function buildPhotoCard(memory, index) {
     var figure = document.createElement("figure");
     figure.className = "photo-card";
+    figure.tabIndex = 0;
+    figure.setAttribute("role", "button");
+    figure.setAttribute("aria-label", "Open photo: " + ((memory && (memory.caption || memory.text)) || "little moment"));
+    figure.addEventListener("click", function () { openPhotoPopup(memory, index); });
+    figure.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openPhotoPopup(memory, index); }
+    });
     figure.style.setProperty("--photo-tilt", ((index % 2 ? 1 : -1) * (0.5 + (index % 3) * 0.35)) + "deg");
     if (memory && memory.src && memory.type !== "video") {
       var img = document.createElement("img");
