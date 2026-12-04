@@ -49,6 +49,27 @@ h1 {
 
 main { flex: 1; }
 
+/* Pixelated, translucent ocean sunset background */
+.sunset-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  opacity: 0.42;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  pointer-events: none;
+}
+
+.top,
+main,
+.shelf-wrap {
+  position: relative;
+  z-index: 1;
+}
+
 /* A quiet left-side column of little bubbles, with the bubbles themselves
    remaining individually clickable. */
 .bubble-field {
@@ -743,7 +764,7 @@ h2 {
 .music-player {
   position: fixed;
   z-index: 5;
-  top: 34vh;
+  top: 39vh;
   left: max(16px, calc(50% - 610px));
   width: 196px;
   padding: 10px;
@@ -892,7 +913,7 @@ body.winter-mode .winter-decor { display:block; }
   }
 }
 @media (max-width: 640px) {
-  .music-player { width:min(240px,calc(100% - 110px)); margin-left:76px; margin-right:auto; }
+  .music-player { width:min(240px,calc(100% - 110px)); margin-left:auto; margin-right:auto; }
   .winter-ground { height:43px; }
   .winter-lights { bottom:39px; }
   .winter-decor { height:80px; }
