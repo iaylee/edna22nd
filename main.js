@@ -699,6 +699,7 @@
     closeLetter.setAttribute("tabindex", "0");
     letterScroll.setAttribute("tabindex", "0");
     stage.classList.add("reading");
+    document.body.classList.add("letter-reading");
     setHint("your letter is unfolded · scroll inside to read");
   }
 
@@ -787,6 +788,7 @@
 
       window.setTimeout(function () {
         stage.classList.remove("reading");
+        document.body.classList.remove("letter-reading");
         envelope.dataset.state = "sealed";
         setHint("click the seal to open the envelope");
         seal.focus({ preventScroll: true });

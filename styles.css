@@ -922,3 +922,8 @@ body.winter-mode .winter-decor { display:block; }
   .snowflake { animation:none; top:10vh; opacity:.8; }
   .winter-toggle:hover { transform:none; }
 }
+
+body.letter-reading main,
+main:has(.stage.reading) {
+  z-index: 20;
+}
