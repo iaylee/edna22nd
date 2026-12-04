@@ -21,15 +21,15 @@ window.BIRTHDAY = {
     },
     {
       "type": "text",
-      "content": "tbh i'm not entirely sure how this digital present is going to be received. but i spent a riDONKulous amount of time on it and i hope it brings one of your ·ㅅ· smiles to your face"
+      "content": "tbh i'm not entirely sure how this digital present is going to be received. but i spent a riDONKulous amount of time on it and i hope it brings one of your ·ㅅ· smiles to your face ><"
     },
     {
       "type": "text",
-      "content": "다시 한번 22살 어어어어어어엄청 축하해용~~"
+      "content": "다시 한번 22살 워마어마하게 축하해용~~"
     },
     {
       "type": "text",
-      "content": "(whisper) 많이 사랑하는거 알지?"
+      "content": "(whisper) 많이 사랑하는거 알지? ;)"
     }
   ],
   "verses": [
