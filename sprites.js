@@ -89,7 +89,7 @@
   };
 
   function paint(canvas, rows, scale) {
-    if (!canvas) return;
+    if (!canvas || typeof canvas.getContext !== "function") return;
     var height = rows.length;
     var width = rows[0].length;
     canvas.width = width * scale;

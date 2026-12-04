@@ -321,11 +321,44 @@ main { flex: 1; }
   overflow-wrap: anywhere;
 }
 
-/* Keep the message comfortably readable without oversized lettering. */
-.letter-scroll #letter-text {
-  font-size: 16px !important;
-  line-height: 1.5;
+/* Rich content inside the pull-out letter */
+.letter-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
 }
+.letter-content p {
+  margin: 0;
+  font-size: 25px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.letter-media {
+  width: min(100%, 440px);
+  margin: 4px auto;
+}
+.letter-media img,
+.letter-media video {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  background: #eee5f6;
+  border: 3px solid var(--line);
+  border-radius: 7px;
+  box-shadow: 4px 4px 0 rgba(52, 35, 69, 0.14);
+}
+.letter-media figcaption {
+  margin-top: 8px;
+  font-family: Silkscreen, "Courier New", monospace;
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.letter-video video { max-height: 420px; }
 
 .envelope.letter-out {
   z-index: 11;
@@ -691,3 +724,180 @@ h2 {
 .photo-popup-comment { max-width: 620px; margin: 2px 8px 4px; color: var(--ink); font-family: VT323, "Courier New", monospace; font-size: 21px; line-height: 1.25; text-align: center; white-space: pre-wrap; overflow-wrap: anywhere; }
 .photo-popup-comment[hidden] { display: none; }
 @media (max-width: 600px) { .photo-popup-frame { padding: 12px; } .photo-popup-comment { font-size: 18px; } }
+
+
+/* Replaceable image slots beside the page title */
+.header-image {
+  display: block;
+  height: 104px;
+  max-width: 104px;
+  object-fit: contain;
+  image-rendering: auto;
+}
+@media (max-width: 640px) {
+  .header-image { height: 72px; max-width: 72px; }
+}
+
+
+/* Compact Spotify player tucked between the bubbles and envelope */
+.music-player {
+  position: fixed;
+  z-index: 5;
+  top: 34vh;
+  left: max(16px, calc(50% - 610px));
+  width: 196px;
+  padding: 10px;
+  border: 2px solid rgba(255,255,255,.9);
+  border-radius: 14px;
+  background: rgba(255,248,238,.9);
+  box-shadow: 0 5px 18px rgba(107,83,136,.14);
+  backdrop-filter: blur(6px);
+}
+.music-player-title {
+  margin: 0 0 7px;
+  color: var(--ink);
+  font: 8px/1.5 Silkscreen, "Courier New", monospace;
+  text-align: center;
+}
+.music-player iframe { display:block; width:100%; border-radius:10px; }
+.music-player-link {
+  display:block;
+  margin-top:5px;
+  color:#80629e;
+  font: 11px VT323, "Courier New", monospace;
+  text-align:center;
+  text-decoration:none;
+}
+.music-player-link:hover { text-decoration:underline; }
+
+/* Winter mode: gentle snowfall and a little festive scene along the bottom */
+.winter-toggle {
+  position: absolute;
+  left: max(16px, calc(50% - 575px));
+  bottom: 38px;
+  z-index: 7;
+  padding: 10px 12px;
+  border: 2px solid #8b78a5;
+  border-radius: 9px;
+  background: #f7f2ff;
+  color: #66517f;
+  box-shadow: 3px 3px 0 rgba(90,69,116,.22);
+  font: 9px Silkscreen, "Courier New", monospace;
+  cursor: pointer;
+}
+.winter-toggle:hover { transform: translateY(-2px); }
+.winter-toggle:focus-visible { outline:3px solid #9a7ebe; outline-offset:3px; }
+.shelf-wrap {
+  position:relative;
+  z-index:4;
+}
+.jars, .jar, .jar-body, .jar .icon {
+  position:relative;
+  z-index:4;
+}
+
+.snow-layer {
+  position:fixed;
+  z-index:2;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  display:none;
+}
+body.winter-mode .snow-layer { display:block; }
+.snowflake {
+  position:absolute;
+  top:-24px;
+  color:#fff;
+  font-weight:700;
+  text-shadow:0 1px 5px rgba(120,105,150,.35), 0 0 3px rgba(255,255,255,.9);
+  line-height:1;
+  user-select:none;
+  animation-name:snowfall;
+  animation-timing-function:linear;
+  animation-fill-mode:forwards;
+}
+@keyframes snowfall {
+  0% { transform:translate3d(0,-5vh,0) rotate(0deg); opacity:0; }
+  10% { opacity:.95; }
+  90% { opacity:.85; }
+  100% { transform:translate3d(var(--snow-drift),110vh,0) rotate(260deg); opacity:0; }
+}
+.winter-decor {
+  position:fixed;
+  z-index:1;
+  left:0;
+  right:0;
+  bottom:0;
+  height:105px;
+  display:none;
+  pointer-events:none;
+}
+body.winter-mode .winter-decor { display:block; }
+.winter-ground {
+  position:absolute;
+  inset:auto 0 0;
+  height:55px;
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-around;
+  padding:0 4%;
+  background:linear-gradient(to bottom,rgba(255,255,255,0),rgba(255,255,255,.78) 25%,rgba(255,255,255,.96));
+}
+.winter-tree,.winter-snowman {
+  display:block;
+  font-family:system-ui,sans-serif;
+  line-height:1;
+  filter:drop-shadow(0 2px 2px rgba(90,69,116,.16));
+}
+.winter-tree { font-size:clamp(34px,5vw,58px); }
+.winter-snowman { font-size:clamp(27px,4vw,43px); }
+.tree-two { transform:scale(.82); }
+.tree-three { transform:scale(.68); }
+.snowman-two { transform:scale(.84); }
+.winter-lights {
+  position:absolute;
+  left:3%;
+  right:3%;
+  bottom:50px;
+  height:22px;
+  border-top:2px solid #9a7ebe;
+  border-radius:50%;
+  background:
+    radial-gradient(circle at 5% 8px,#ff7c9c 0 4px,transparent 5px),
+    radial-gradient(circle at 14% 13px,#ffd66e 0 4px,transparent 5px),
+    radial-gradient(circle at 24% 7px,#8dd8b5 0 4px,transparent 5px),
+    radial-gradient(circle at 34% 13px,#a5c9ff 0 4px,transparent 5px),
+    radial-gradient(circle at 44% 7px,#ff7c9c 0 4px,transparent 5px),
+    radial-gradient(circle at 54% 13px,#ffd66e 0 4px,transparent 5px),
+    radial-gradient(circle at 64% 7px,#8dd8b5 0 4px,transparent 5px),
+    radial-gradient(circle at 74% 13px,#a5c9ff 0 4px,transparent 5px),
+    radial-gradient(circle at 84% 7px,#ff7c9c 0 4px,transparent 5px),
+    radial-gradient(circle at 94% 13px,#ffd66e 0 4px,transparent 5px);
+  filter:drop-shadow(0 0 3px rgba(255,214,110,.45));
+}
+
+@media (max-width: 900px) {
+  .music-player {
+    position:relative;
+    top:auto;
+    left:auto;
+    width:min(260px,calc(100% - 32px));
+    margin:0 auto 18px;
+  }
+  .winter-toggle {
+    position:static;
+    display:block;
+    margin:0 auto 18px;
+  }
+}
+@media (max-width: 640px) {
+  .music-player { width:min(240px,calc(100% - 110px)); margin-left:76px; margin-right:auto; }
+  .winter-ground { height:43px; }
+  .winter-lights { bottom:39px; }
+  .winter-decor { height:80px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowflake { animation:none; top:10vh; opacity:.8; }
+  .winter-toggle:hover { transform:none; }
+}
