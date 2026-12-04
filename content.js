@@ -21,7 +21,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "text",
-      "content": "tbh i'm not entirely sure how this digital present is going to be received. but i hope it brings one of your ·ㅅ· smiles to your face"
+      "content": "tbh i'm not entirely sure how this digital present is going to be received. but i spent a riDONKulous amount of time on it and i hope it brings one of your ·ㅅ· smiles to your face"
     },
     {
       "type": "text",
