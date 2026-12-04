@@ -8,7 +8,7 @@ window.BIRTHDAY = {
   "letter": [
     {
       "type": "video",
-      "src": "media/hbd.mp4",
+      "src": "media/hbd.MP4",
       "caption": "PLEASE don't watch this with anyone else WAUGH"
     },
     {
