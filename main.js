@@ -62,8 +62,8 @@
   }
 
   var DRAG_THRESHOLD = 76;
-  var LETTER_RETURN_MS = reduceMotion ? 0 : 560;
-  var FLAP_CLOSE_MS = reduceMotion ? 0 : 420;
+  var LETTER_RETURN_MS = reduceMotion ? 0 : 760;
+  var FLAP_CLOSE_MS = reduceMotion ? 0 : 620;
   var drag = null;
   var suppressTabClick = false;
   var returnTimer = null;
@@ -669,6 +669,36 @@
     hint.textContent = message;
   }
 
+  function spawnEnvelopeSparkles(originEl, count) {
+    if (reduceMotion || !envelope) return;
+    var symbols = ["✦", "✧", "♥", "✨", "⋆"];
+    var colors = ["#fff4b8", "#f3b6c8", "#e7d8f8", "#ffd66e", "#ffffff"];
+    var envRect = envelope.getBoundingClientRect();
+    var origRect = originEl ? originEl.getBoundingClientRect() : envRect;
+    var cx = origRect.left - envRect.left + origRect.width / 2;
+    var cy = origRect.top - envRect.top + origRect.height / 2;
+
+    for (var i = 0; i < (count || 14); i++) {
+      var spark = document.createElement("span");
+      spark.className = "envelope-sparkle";
+      spark.textContent = symbols[i % symbols.length];
+      spark.style.color = colors[i % colors.length];
+      spark.style.left = cx + "px";
+      spark.style.top = cy + "px";
+      var angle = (Math.PI * 2 * i) / (count || 14) + (Math.random() * 0.45 - 0.22);
+      var dist = 48 + Math.random() * 78;
+      spark.style.setProperty("--sx", Math.round(Math.cos(angle) * dist) + "px");
+      spark.style.setProperty("--sy", Math.round(Math.sin(angle) * dist - 18) + "px");
+      spark.style.setProperty("--srot", Math.round((Math.random() - 0.5) * 260) + "deg");
+      envelope.append(spark);
+      (function (el) {
+        window.setTimeout(function () {
+          if (el.parentNode) el.parentNode.removeChild(el);
+        }, 900);
+      })(spark);
+    }
+  }
+
   function flapIsOpen() {
     return envelope.classList.contains("flap-open");
   }
@@ -681,17 +711,23 @@
     suppressTabClick = false;
     if (flapIsOpen() || envelope.dataset.state === "closing" || letterIsOut()) return;
     window.clearTimeout(returnTimer);
-    envelope.classList.remove("returning");
-    envelope.classList.add("flap-open");
-    envelope.dataset.state = "open";
-    seal.setAttribute("aria-expanded", "true");
-    setHint("the flap is open · drag the tab up to unfold your letter");
+    envelope.classList.remove("returning", "seal-restamping");
+    envelope.classList.add("seal-breaking");
+    spawnEnvelopeSparkles(seal, 16);
+    window.setTimeout(function () {
+      envelope.classList.remove("seal-breaking");
+      envelope.classList.add("flap-open");
+      envelope.dataset.state = "open";
+      seal.setAttribute("aria-expanded", "true");
+      setHint("the flap is open · drag the tab up to unfold your letter");
+    }, reduceMotion ? 0 : 180);
   }
 
   function extractLetter() {
     if (!flapIsOpen() || letterIsOut()) return;
     envelope.classList.remove("dragging-letter");
     envelope.style.removeProperty("--drag-y");
+    spawnEnvelopeSparkles(tab, 18);
     envelope.classList.add("letter-out");
     envelope.dataset.state = "letter-out";
     tab.setAttribute("aria-expanded", "true");
@@ -699,6 +735,7 @@
     closeLetter.setAttribute("tabindex", "0");
     letterScroll.setAttribute("tabindex", "0");
     stage.classList.add("reading");
+    document.body.classList.add("letter-reading");
     setHint("your letter is unfolded · scroll inside to read");
   }
 
@@ -782,14 +819,22 @@
     // Let the paper fold and slide into the pocket before closing the flap.
     returnTimer = window.setTimeout(function () {
       envelope.classList.remove("flap-open", "returning");
+      envelope.classList.add("flap-closing");
       envelope.dataset.state = "closing";
       seal.setAttribute("aria-expanded", "false");
 
       window.setTimeout(function () {
+        envelope.classList.remove("flap-closing");
+        envelope.classList.add("seal-restamping");
+        spawnEnvelopeSparkles(seal, 10);
         stage.classList.remove("reading");
+        document.body.classList.remove("letter-reading");
         envelope.dataset.state = "sealed";
         setHint("click the seal to open the envelope");
         seal.focus({ preventScroll: true });
+        window.setTimeout(function () {
+          envelope.classList.remove("seal-restamping");
+        }, 450);
       }, FLAP_CLOSE_MS);
     }, LETTER_RETURN_MS);
   }
