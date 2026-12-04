@@ -14,13 +14,13 @@
 <body>
   <!-- <button id="clickBtn" type="button"> -->
   <header class="top">
-    <canvas id="sprite-rabbit" class="sprite" width="64" height="64" aria-hidden="true"></canvas>
+    <img id="sprite-rabbit" class="sprite header-image" src="media/ac.png" alt="miffy image">
     <div>
       <div><h3>to: sungah</h3></div>
       <h1>HAPPY EDNA<br>DAY</h1>
       <div align="right"><h3>mwah, sophia</h3></div>
     </div>
-    <canvas id="sprite-beagle" class="sprite" width="64" height="64" aria-hidden="true"></canvas>
+    <img id="sprite-beagle" class="sprite header-image" src="media/ab.png" alt="snoopy image">
   </header>
 
   <main>
@@ -41,7 +41,7 @@
             <button class="pixel-btn letter-close" id="letter-close" type="button" tabindex="-1">close ×</button>
           </header>
           <div class="letter-scroll" id="letter-scroll" tabindex="-1">
-            <p id="letter-text"></p>
+            <div id="letter-content" class="letter-content" aria-label="Letter content"></div>
           </div>
         </article>
         <div class="pocket" aria-hidden="true"></div>
@@ -59,6 +59,33 @@
   </main>
 
   <aside class="bubble-field" id="bubble-field" aria-label="Floating bubbles to pop"></aside>
+
+  <aside class="music-player" aria-label="Music player">
+    <p class="music-player-title">✦ birthday soundtrack ✦</p>
+    <iframe
+      title="Taylor Swift — 22"
+      src="https://open.spotify.com/embed/track/6ce41JVa6KFaryfmC2bu2W?utm_source=generator"
+      width="100%"
+      height="152"
+      style="border:0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy"
+      allowfullscreen
+    ></iframe>
+    <a class="music-player-link" href="https://open.spotify.com/track/6ce41JVa6KFaryfmC2bu2W" target="_blank" rel="noopener noreferrer">open in Spotify ↗</a>
+  </aside>
+
+  <div class="winter-decor" id="winter-decor" aria-hidden="true">
+    <div class="winter-lights"></div>
+    <div class="winter-ground">
+      <span class="winter-tree tree-one">🎄</span>
+      <span class="winter-snowman snowman-one">⛄</span>
+      <span class="winter-tree tree-two">🎄</span>
+      <span class="winter-snowman snowman-two">☃️</span>
+      <span class="winter-tree tree-three">🎄</span>
+    </div>
+  </div>
+  <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
   <aside class="photo-carousel" id="photo-carousel" aria-label="A vertical carousel of memories">
     <div class="photo-carousel-heading"><span aria-hidden="true">✦</span><span>little moments</span><span aria-hidden="true">✦</span></div>
     <div class="photo-carousel-window" id="photo-carousel-window" tabindex="0" aria-label="Scroll through pictures"><div class="photo-carousel-track" id="photo-carousel-track"></div></div>
@@ -67,6 +94,7 @@
 
 
   <footer class="shelf-wrap">
+    <button class="winter-toggle" id="winter-toggle" type="button" aria-pressed="false">❄ make it snow ❄</button>
     <div class="jars">
       <button class="jar" type="button" data-jar="encouragement">
         <span class="lid" aria-hidden="true"></span>

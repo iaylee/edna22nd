@@ -15,6 +15,52 @@
   var bubbleField = document.getElementById("bubble-field");
 
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Optional winter mode: gentle snowfall plus a festive scene at the bottom.
+  var winterToggle = document.getElementById("winter-toggle");
+  var snowLayer = document.getElementById("snow-layer");
+  var snowTimer = null;
+  var reducedSnowMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function makeSnowflake() {
+    if (!snowLayer || !document.body.classList.contains("winter-mode")) return;
+    var flake = document.createElement("span");
+    flake.className = "snowflake";
+    flake.textContent = Math.random() > 0.35 ? "❄" : "✦";
+    flake.style.left = (Math.random() * 100) + "vw";
+    flake.style.fontSize = (15 + Math.random() * 18) + "px";
+    flake.style.setProperty("--snow-drift", ((Math.random() * 150) - 75) + "px");
+    var duration = 6 + Math.random() * 8;
+    flake.style.animationDuration = duration + "s";
+    snowLayer.append(flake);
+    window.setTimeout(function () {
+      if (flake.parentNode) flake.parentNode.removeChild(flake);
+    }, duration * 1000 + 300);
+  }
+
+  function startSnow() {
+    if (!snowLayer || reducedSnowMotion) return;
+    for (var i = 0; i < 36; i++) window.setTimeout(makeSnowflake, i * 140);
+    snowTimer = window.setInterval(makeSnowflake, 170);
+  }
+
+  function stopSnow() {
+    window.clearInterval(snowTimer);
+    snowTimer = null;
+    if (snowLayer) snowLayer.replaceChildren();
+  }
+
+  if (winterToggle) {
+    winterToggle.addEventListener("click", function () {
+      var enabled = !document.body.classList.contains("winter-mode");
+      document.body.classList.toggle("winter-mode", enabled);
+      winterToggle.setAttribute("aria-pressed", String(enabled));
+      winterToggle.textContent = enabled ? "☃ stop the snow ☃" : "❄ make it snow ❄";
+      if (enabled) startSnow();
+      else stopSnow();
+    });
+  }
+
   var DRAG_THRESHOLD = 76;
   var LETTER_RETURN_MS = reduceMotion ? 0 : 560;
   var FLAP_CLOSE_MS = reduceMotion ? 0 : 420;
@@ -326,7 +372,65 @@
     { animal: "Alpaca", fact: "An alpaca's padded feet help it walk across fragile mountain terrain." }
   ];
 
-  document.getElementById("letter-text").textContent = data.letter;
+  // The letter accepts plain text or an array of text, image, and video blocks.
+  // Elements are created safely without injecting HTML from the content file.
+  function renderLetterContent(letterData) {
+    var container = document.getElementById("letter-content");
+    if (!container) return;
+    container.replaceChildren();
+    var blocks = Array.isArray(letterData)
+      ? letterData
+      : [{ type: "text", content: letterData == null ? "" : String(letterData) }];
+
+    blocks.forEach(function (block) {
+      if (typeof block === "string") block = { type: "text", content: block };
+      if (!block || typeof block !== "object") return;
+
+      if (block.type === "image" && block.src) {
+        var figure = document.createElement("figure");
+        figure.className = "letter-media";
+        var image = document.createElement("img");
+        image.src = block.src;
+        image.alt = block.alt || block.caption || "Photo in the birthday letter";
+        image.loading = "lazy";
+        figure.append(image);
+        if (block.caption) {
+          var caption = document.createElement("figcaption");
+          caption.textContent = block.caption;
+          figure.append(caption);
+        }
+        container.append(figure);
+        return;
+      }
+
+      if (block.type === "video" && block.src) {
+        var videoFigure = document.createElement("figure");
+        videoFigure.className = "letter-media letter-video";
+        var video = document.createElement("video");
+        video.controls = true;
+        video.playsInline = true;
+        video.preload = "metadata";
+        video.src = block.src;
+        if (block.poster) video.poster = block.poster;
+        video.setAttribute("aria-label", block.caption || "Video in the birthday letter");
+        videoFigure.append(video);
+        if (block.caption) {
+          var videoCaption = document.createElement("figcaption");
+          videoCaption.textContent = block.caption;
+          videoFigure.append(videoCaption);
+        }
+        container.append(videoFigure);
+        return;
+      }
+
+      if (block.type === "text") {
+        var paragraph = document.createElement("p");
+        paragraph.textContent = block.content == null ? "" : String(block.content);
+        container.append(paragraph);
+      }
+    });
+  }
+  renderLetterContent(data.letter);
 
   // Floating bubbles are generated in the left-side field. The two silly
   // faces appear most often, and consecutive pops always show different emoji.

@@ -5,8 +5,33 @@
 // scene picks the pixel picture when src is left off.
 
 window.BIRTHDAY = {
-  "letter": 
-    "Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.Happy birthday.\n\nI am glad you are in the world today. This note is a placeholder — write the real one in content.js, in the letter field.\n\nWith love.",
+  "letter": [
+    {
+      "type": "video",
+      "src": "media/hbd.mp4",
+      "caption": "PLEASE don't watch this with anyone else WAUGH"
+    },
+    {
+      "type": "text",
+      "content": "i hope you enjoy taking a look around this site <3"
+    },
+    {
+      "type": "text",
+      "content": "i tried to add as much detail as i could within the time that i had. have you tried popping the bubbles or clicking the pics yet? hehe"
+    },
+    {
+      "type": "text",
+      "content": "tbh i'm not entirely sure how this digital present is going to be received. but i hope it brings one of your ·ㅅ· smiles to your face"
+    },
+    {
+      "type": "text",
+      "content": "다시 한번 22살 어어어어어어엄청 축하해용~~"
+    },
+    {
+      "type": "text",
+      "content": "(whisper) 많이 사랑하는거 알지?"
+    }
+  ],
   "verses": [
     {"ref": "Psalms 16:11", "text": "God reveals the path of life, bringing complete joy and eternal pleasures in His presence."},
     {"ref": "Proverbs 17:17", "text": "A true friend shows love at all times, and a sibling is born to help during times of adversity."},
