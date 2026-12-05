@@ -451,7 +451,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/98.png",
+      "src": "media/98.jpeg",
       "text": "eggs within egg"
     },
     {
