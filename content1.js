@@ -466,12 +466,12 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/43.PNG",
+      "src": "media/43.png",
       "text": "megalodon?"
     },
     {
       "type": "image",
-      "src": "media/44.PNG",
+      "src": "media/44.png",
       "text": "megalodon."
     },
     {
@@ -481,7 +481,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/45.PNG",
+      "src": "media/45.png",
       "text": "♡"
     },
     {
@@ -511,7 +511,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/47.PNG",
+      "src": "media/47.png",
       "text": "BEARD AHAHAHHAHAHA"
     },
     {
@@ -536,7 +536,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_3480.JPG",
+      "src": "media/IMG_3480.jpg",
       "text": "babie"
     },
     {
@@ -556,12 +556,12 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_9108.png",
+      "src": "media/IMG_9108.PNG",
       "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/IMG_9201.JPG",
+      "src": "media/IMG_9201.jpg",
       "text": "♡"
     },
     {
@@ -581,7 +581,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/52.pnG",
+      "src": "media/52.png",
       "text": "the start of a legend"
     },
     {
@@ -591,7 +591,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/53.pnG",
+      "src": "media/53.png",
       "text": "♡"
     },
     {
@@ -761,12 +761,12 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/3.PNG",
+      "src": "media/3.png",
       "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/4.PNG",
+      "src": "media/4.png",
       "text": "pic still haunts me WHAT IF I FELL HUHHHHHHH"
     },
     {
@@ -781,7 +781,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/2.PNG",
+      "src": "media/2.png",
       "text": "the timing omg"
     },
     {
@@ -826,12 +826,12 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/6.PNG",
+      "src": "media/6.png",
       "text": "♡"
     },
     {
       "type": "image",
-      "src": "media/7.PNG",
+      "src": "media/7.png",
       "text": "prolly one of our first hangouts?"
     },
     {
@@ -846,7 +846,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_9889.pnG",
+      "src": "media/IMG_9889.PNG",
       "text": "adorable."
     },
     {
@@ -866,7 +866,7 @@ window.BIRTHDAY = {
     },
     {
       "type": "image",
-      "src": "media/IMG_9984.JPG",
+      "src": "media/IMG_9984.jpg",
       "text": "look, she says, it's shaped like a heart, she says. (sniffilytoocough)"
     },
     {
